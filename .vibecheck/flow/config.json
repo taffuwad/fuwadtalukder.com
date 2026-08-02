@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "projectName": "podfolio2.0",
+  "userName": "developer",
+  "skillLevel": "intermediate",
+  "outputFolder": ".vibecheck/flow",
+  "planningArtifacts": ".vibecheck\\flow\\planning-artifacts",
+  "implementationArtifacts": ".vibecheck\\flow\\implementation-artifacts",
+  "installedAt": "2026-08-02T03:31:32.187Z",
+  "ide": [
+    "cursor"
+  ]
+}

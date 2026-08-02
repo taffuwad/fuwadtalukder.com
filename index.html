@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Fuwad Talukder | Frontend Developer</title>
+<!-- <link rel="stylesheet" href="style.css"> -->
+ <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+<link rel="stylesheet" href="styles.css">
+<meta name="description" content="Premium portfolio of Fuwad Talukder — Frontend Web Developer specializing in React, GSAP, and modern web animations."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.css"/>
+
+</head>
+<body class="site-body">
+<!-- ===== NAVBAR ===== -->
+<header id="navbar" class="site-header">
+  <nav class="site-nav site-container">
+    <a href="#home" class="site-logo magnetic">Fuwad</a>
+    <ul class="primary-nav">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About Me</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="https://wa.me/8801920409685" class="lets-talk magnetic">Let's Talk <i class="ri-arrow-right-fill"></i></a>
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+      <span class="menu-toggle__bar menu-toggle__bar--rotatable"></span>
+      <span class="menu-toggle__bar"></span>
+      <span class="menu-toggle__bar menu-toggle__bar--rotatable"></span>
+    </button>
+  </nav>
+</header>
+<div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+  <a href="#home" class="mobile-link">Home</a>
+  <a href="#about" class="mobile-link">About Me</a>
+  <a href="#projects" class="mobile-link">Projects</a>
+  <a href="#contact" class="mobile-link">Contact</a>
+  <a href="https://wa.me/8801920409685" class="mobile-link mobile-link--cta">Let's Talk</a>
+</div>
+<!-- ===== HERO ===== -->
+<section id="home" class="hero">
+  <!-- Background Hero Image -->
+  <div class="hero-media">
+    <!-- Use your actual uploaded portrait image URL here -->
+    <img src="hero-img/fuwad.png" alt="Fuwad Talukder" class="hero-image"/>
+    <div class="hero-image-overlay"></div>
+  </div>
+  
+  <div class="hero-layout site-container">
+    <div class="hero-copy">
+      <p class="hero-label">Frontend Web Developer</p>
+      <h1 class="hero-title">
+        Turning Ideas<br>
+        Into Interactive<br>
+        <span class="hero-title__accent">Reality.</span>
+      </h1>
+      <p class="hero-para">
+        I build fast, responsive, and visually engaging web experiences using modern frontend technologies and creative animations.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="button button--accent button--hero magnetic">Hire Me</a>
+        <a href="#" class="button button--outline button--hero magnetic">Download CV</a>
+      </div>
+      <div class="social-links hero-socials">
+        <a href="#" class="social-link social-link--hero magnetic" aria-label="GitHub">
+          <svg class="social-icon" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.645-.735-3.875-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="#" class="social-link social-link--hero magnetic" aria-label="LinkedIn">
+          <svg class="social-icon" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="#" class="social-link social-link--hero magnetic" aria-label="X">
+          <svg class="social-icon" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.742l7.727-8.835L1.54 2.25h7.48l4.255 5.632L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-spacer"></div>
+  </div>
+  <div class="hero-scroll">
+    <span class="hero-scroll__label">Scroll <i class="ri-scroll-to-bottom-line"></i></span>
+    <div class="hero-scroll__line"></div>
+  </div>
+</section>
+<!-- ===== ABOUT ===== -->
+<section id="about" class="site-section">
+  <div class="site-container">
+    <div class="section-grid section-grid--aligned">
+      <div class="about-visual reveal">
+        <div class="about-image-frame">
+          <img src="hero-img/about-hero.png" alt="About" class="about-image" loading="lazy"/>
+        </div>
+        <div class="about-decoration about-decoration--square"></div>
+        <div class="about-decoration about-decoration--circle"></div>
+      </div>
+      <div>
+        <p class="section-eyebrow reveal">About Me</p>
+        <h2 class="section-title section-title--wide reveal">Crafting digital experiences that feel alive</h2>
+        <p class="about-copy about-copy--first reveal">I'm Fuwad Talukder, a frontend developer passionate about building interfaces that are not only functional but emotionally engaging. I care deeply about user experience, clean architecture, and the subtle details that make a product feel premium.</p>
+        <p class="about-copy about-copy--last reveal">From fluid animations with GSAP to buttery smooth scrolling with Lenis, I turn static designs into memorable digital experiences.</p>
+        <div class="stats-grid reveal">
+          <div class="stat">
+            <div class="stat-value stat-num" data-target="2">0</div>
+            <div class="stat-label">Years Exp</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value stat-num" data-target="30">0</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value stat-num" data-target="15">0</div>
+            <div class="stat-label">Happy Clients</div>
+          </div>
+          <div>
+            <div class="stat-value">100%</div>
+            <div class="stat-label">Responsive</div>
+          </div>
+        </div>
+
+        <!-- Skills Moved Into About Section -->
+        <div class="skills reveal">
+          <p class="skills-heading">Technologies I Work With</p>
+          <div class="skills-grid">
+            <div class="skill-card"><div class="skill-icon"><i class="ri-html5-line" id="html"></i></div><h4 class="skill-name html">HTML5</h4></div>
+            <div class="skill-card"><div class="skill-icon css"><i class="ri-css3-line" id="css"></i></div><h4 class="skill-name css">CSS3</h4></div>
+            <div class="skill-card"><div class="skill-icon tailwind"><i class="ri-tailwind-css-line" id="tailwind"></i></div><h4 class="skill-name tailwind">Tailwind CSS</h4></div>
+            <div class="skill-card"><div class="skill-icon js"><i class="ri-javascript-line" id="js"></i></div><h4 class="skill-name js">JavaScript</h4></div>
+            <div class="skill-card"><div class="skill-icon react"><i class="ri-reactjs-fill" id="react"></i></div><h4 class="skill-name react">React.js</h4></div>
+            <div class="skill-card png-card"><div class="skill-icon"><img src="content-img/gsap.png" alt=""></div><h4 class="skill-name gsap">GSAP</h4></div>
+            <!-- <div class="skill-card png-card"><div class="skill-icon"><img src="" alt=""></div><h4 class="skill-name">Locomotive</h4></div>
+            <div class="skill-card png-card"><div class="skill-icon"><img src="" alt=""></div><h4 class="skill-name">Lenis</h4></div> -->
+          </div>
+        </div>
+      </div><i class="ri-javascript-line"></i>
+    </div>
+  </div>
+</section>
+<!-- ===== PROJECTS ===== -->
+<section id="projects" class="site-section">
+  <div class="site-container">
+    <div class="projects-header">
+      <div>
+        <p class="section-eyebrow reveal">Portfolio</p>
+        <h2 class="section-title reveal">Selected Works</h2>
+      </div>
+      <p class="projects-intro reveal">A curated selection of projects showcasing modern frontend craft and interactive design.</p>
+    </div>
+    <div class="projects-grid">
+      <article class="project-card reveal">
+        <div class="project-media">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop" alt="Analytics Dashboard" class="project-image" loading="lazy"/>
+          <div class="project-image-overlay"></div>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="project-tag">React</span>
+            <span class="project-tag">GSAP</span>
+            <span class="project-tag">Tailwind</span>
+          </div>
+          <h3 class="project-title">Analytics Dashboard</h3>
+          <p class="project-description">Real-time data visualization with fluid transitions and interactive charts.</p>
+          <div class="project-links">
+            <a href="#" class="project-link project-link--demo">Live Demo</a>
+            <a href="#" class="project-link project-link--source">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card reveal">
+        <div class="project-media">
+          <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=800&h=500&fit=crop" alt="Luxe Commerce" class="project-image" loading="lazy"/>
+          <div class="project-image-overlay"></div>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="project-tag">Next.js</span>
+            <span class="project-tag">Lenis</span>
+            <span class="project-tag">Swiper</span>
+          </div>
+          <h3 class="project-title">Luxe Commerce</h3>
+          <p class="project-description">Premium e-commerce with buttery scrolling and micro-interactions.</p>
+          <div class="project-links">
+            <a href="#" class="project-link project-link--demo">Live Demo</a>
+            <a href="#" class="project-link project-link--source">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card reveal">
+        <div class="project-media">
+          <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=500&fit=crop" alt="Studio Noir" class="project-image" loading="lazy"/>
+          <div class="project-image-overlay"></div>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="project-tag">GSAP</span>
+            <span class="project-tag">Locomotive</span>
+            <span class="project-tag">HTML/CSS</span>
+          </div>
+          <h3 class="project-title">Studio Noir</h3>
+          <p class="project-description">Creative agency site with advanced scroll storytelling and parallax.</p>
+          <div class="project-links">
+            <a href="#" class="project-link project-link--demo">Live Demo</a>
+            <a href="#" class="project-link project-link--source">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card reveal">
+        <div class="project-media">
+          <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&h=500&fit=crop" alt="Pulse App" class="project-image" loading="lazy"/>
+          <div class="project-image-overlay"></div>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="project-tag">React</span>
+            <span class="project-tag">Tailwind</span>
+            <span class="project-tag">Framer</span>
+          </div>
+          <h3 class="project-title">Pulse App Landing</h3>
+          <p class="project-description">High-converting fitness app landing with scroll-triggered motion.</p>
+          <div class="project-links">
+            <a href="#" class="project-link project-link--demo">Live Demo</a>
+            <a href="#" class="project-link project-link--source">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card reveal">
+        <div class="project-media">
+          <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=500&fit=crop" alt="CodeFlow IDE" class="project-image" loading="lazy"/>
+          <div class="project-image-overlay"></div>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="project-tag">React</span>
+            <span class="project-tag">GSAP</span>
+            <span class="project-tag">WebGL</span>
+          </div>
+          <h3 class="project-title">CodeFlow IDE</h3>
+          <p class="project-description">Browser-based code editor with cinematic onboarding animations.</p>
+          <div class="project-links">
+            <a href="#" class="project-link project-link--demo">Live Demo</a>
+            <a href="#" class="project-link project-link--source">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card reveal">
+        <div class="project-media">
+          <img src="https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=800&h=500&fit=crop" alt="Nexus Social" class="project-image" loading="lazy"/>
+          <div class="project-image-overlay"></div>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="project-tag">React</span>
+            <span class="project-tag">Lenis</span>
+            <span class="project-tag">Swiper</span>
+          </div>
+          <h3 class="project-title">Nexus Social</h3>
+          <p class="project-description">Social platform concept with horizontal feeds and fluid navigation.</p>
+          <div class="project-links">
+            <a href="#" class="project-link project-link--demo">Live Demo</a>
+            <a href="#" class="project-link project-link--source">GitHub</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- ===== HORIZONTAL SHOWCASE ===== -->
+<section class="horizontal-section" id="horizontal">
+  <div class="showcase-header site-container">
+    <p class="section-eyebrow section-eyebrow--compact reveal">Featured</p>
+    <h2 class="showcase-title reveal">Scroll Through the Work</h2>
+  </div>
+  <div class="showcase-viewport">
+    <div class="showcase-track" id="horizontal-track">
+      <div class="showcase-card">
+        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=400&fit=crop" class="showcase-image" alt="" loading="lazy"/>
+        <div class="showcase-content glass"><h4 class="showcase-name">DevSpace</h4><p class="showcase-description">Collaborative coding platform</p></div>
+      </div>
+      <div class="showcase-card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&fit=crop" class="showcase-image" alt="" loading="lazy"/>
+        <div class="showcase-content glass"><h4 class="showcase-name">PixelForge</h4><p class="showcase-description">Design system builder</p></div>
+      </div>
+      <div class="showcase-card">
+        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=400&fit=crop" class="showcase-image" alt="" loading="lazy"/>
+        <div class="showcase-content glass"><h4 class="showcase-name">Aura UI</h4><p class="showcase-description">Component library</p></div>
+      </div>
+      <div class="showcase-card">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" class="showcase-image" alt="" loading="lazy"/>
+        <div class="showcase-content glass"><h4 class="showcase-name">Orbit Analytics</h4><p class="showcase-description">SaaS dashboard</p></div>
+      </div>
+      <div class="showcase-card">
+        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600&h=400&fit=crop" class="showcase-image" alt="" loading="lazy"/>
+        <div class="showcase-content glass"><h4 class="showcase-name">Void Agency</h4><p class="showcase-description">Creative portfolio</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="site-section">
+  <div class="site-container">
+    <div class="contact-grid">
+      <div class="contact-information">
+        <p class="section-eyebrow reveal">Get In Touch</p>
+        <h2 class="section-title section-title--wide reveal">Let's Build Something<br><span class="contact-title__accent">Amazing</span> Together.</h2>
+        <p class="contact-description reveal">Have a project in mind? I'd love to hear about it. Let's create something exceptional.</p>
+        <div class="contact-details reveal">
+          <div>
+            <p class="contact-label">Email</p>
+            <a href="mailto:hello@fuwad.dev" class="contact-link">taffuwad7x@gmail.com</a>
+          </div>
+          <div>
+            <p class="contact-label">Contact Me on WhatsApp</p>
+            <a href="tel:+8801700000000" class="contact-link">+880 1920409685</a>
+          </div>
+          <div>
+            <p class="contact-label">Location</p>
+            <p class="contact-value">Available Worldwide</p>
+          </div>
+        </div>
+        <div class="social-links contact-socials reveal">
+          <a href="#" class="social-link social-link--contact magnetic" aria-label="GitHub">
+            <svg class="social-icon" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.645-.735-3.875-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="#" class="social-link social-link--contact magnetic" aria-label="LinkedIn">
+            <svg class="social-icon" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+        </div>
+      </div>
+      <form id="contact-form" class="contact-form reveal">
+        <div>
+          <label class="form-label">Name</label>
+          <input type="text" required class="form-input" placeholder="Your name"/>
+        </div>
+        <div>
+          <label class="form-label">Email</label>
+          <input type="email" required class="form-input" placeholder="you@example.com"/>
+        </div>
+        <div>
+          <label class="form-label">Message</label>
+          <textarea rows="5" required class="form-input form-input--textarea" placeholder="Tell me about your project..."></textarea>
+        </div>
+        <button type="submit" class="button button--accent button--form magnetic">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="site-container">
+    <div class="footer-content">
+      <a href="#home" class="footer-logo">Fuwad</a>
+      <ul class="footer-nav">
+        <li><a href="#home" class="footer-link">Home</a></li>
+        <li><a href="#about" class="footer-link">About</a></li>
+        <li><a href="#projects" class="footer-link">Projects</a></li>
+        <li><a href="#contact" class="footer-link">Contact</a></li>
+      </ul>
+      <p class="footer-copyright">© 2026 Fuwad Talukder</p>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
