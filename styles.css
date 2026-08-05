@@ -1,8 +1,8 @@
 /* Base -------------------------------------------------------------------- */
 @font-face {
-    font-family: "futuralt";
-    src: url("./font/futuralt-1.ttf") format("opentype");
-    font-weight: normal;
+    font-family: "gc-epicpro";
+    src: url("./font/gc-epicpro.ttf") format("opentype");
+    font-weight: 700;
     font-style: normal;
 }
 
@@ -13,7 +13,7 @@
   --content-width: 1400px;
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 
-  --hero-font: "futuralt";
+  --hero-font: "gc-epicpro";
   --main-font: "satoshi",sans-serif;
 }
 
@@ -252,7 +252,8 @@ button {
 .mobile-link {
   color: #fff;
   font-size: 1.875rem;
-  font-weight: 600;
+  font-weight: 300;
+  letter-spacing: 0.025em;
 }
 
 .mobile-link--cta {
